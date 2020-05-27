@@ -1,7 +1,7 @@
 # Getting Started With Morpho
 Morpho is a plugin that connect ENVI-met to Grasshopper, Dynamo and potentially other software.
 It is WIP but it contains already many functionalities to test.
-## Software tested
+## Tested software
 * Grasshopper for Rhino 6
 * Dynamo for Revit 2021
 ## Installation Instructions
